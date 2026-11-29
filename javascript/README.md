@@ -25,6 +25,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Boolean Check Function](functions/boolean-check-function/)
 - [Email Masker](functions/email-masker/)
 - [Loan Qualification Checker](functions/loan-qualification-checker/)
+- [Temperature Converter](functions/temperature-converter/)
 
 ### Arrays
 

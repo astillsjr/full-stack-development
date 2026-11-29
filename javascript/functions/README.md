@@ -20,6 +20,10 @@ Build a function that masks the username of a given email.
 **Description**:  
 Build a function that determines your eligibility for a loan, depending on your annual income and credit score.
 
+### Temperature Converter
+**Description**:  
+Write a function that converts the temperature from Celsius to Fahrenheit.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
