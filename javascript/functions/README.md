@@ -32,6 +32,11 @@ Write a function that updates the count, and determines whether the player has t
 **Description**:  
 Write a function that determines if the given year is a leap year.
 
+### Truncate String Algorithm
+**Description**:  
+Write a function that truncates a string to a certain length.
+
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

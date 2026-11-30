@@ -28,6 +28,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Temperature Converter](functions/temperature-converter/)
 - [Card Counting Assistant](functions/card-counting-assistant/)
 - [Leap Year Calculator](functions/leap-year-calculator/)
+- [Truncate String Algorithm](functions/truncate-string-algorithm/)
 
 ### Arrays
 
