@@ -28,6 +28,10 @@ Write a function that converts the temperature from Celsius to Fahrenheit.
 **Description**:  
 Write a function that updates the count, and determines whether the player has the advangate on the next hand.
 
+### Leap Year Caculator
+**Description**:  
+Write a function that determines if the given year is a leap year.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

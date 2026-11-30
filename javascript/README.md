@@ -27,6 +27,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Loan Qualification Checker](functions/loan-qualification-checker/)
 - [Temperature Converter](functions/temperature-converter/)
 - [Card Counting Assistant](functions/card-counting-assistant/)
+- [Leap Year Calculator](functions/leap-year-calculator/)
 
 ### Arrays
 
