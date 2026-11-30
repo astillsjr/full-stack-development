@@ -26,6 +26,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Email Masker](functions/email-masker/)
 - [Loan Qualification Checker](functions/loan-qualification-checker/)
 - [Temperature Converter](functions/temperature-converter/)
+- [Card Counting Assistant](functions/card-counting-assistant/)
 
 ### Arrays
 

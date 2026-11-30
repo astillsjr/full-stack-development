@@ -24,6 +24,10 @@ Build a function that determines your eligibility for a loan, depending on your 
 **Description**:  
 Write a function that converts the temperature from Celsius to Fahrenheit.
 
+### Card Counting Assistant
+**Description**:  
+Write a function that updates the count, and determines whether the player has the advangate on the next hand.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
