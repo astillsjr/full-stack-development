@@ -1,4 +1,4 @@
-# Variables and Strings Projects
+# Functions Projects
 
 This folder contains projects focused on JavaScript functions. These exercises reinforce declaring functions and managing scope.
 
@@ -10,15 +10,15 @@ Build a basic calculator. Practice defining and invoking functions.
 
 ### Boolean Check Function
 **Description**:  
-Build a function that checks if a value is classified as a boolean primitve.
+Write a function that checks if a value is classified as a boolean primitve.
 
 ### Email Masker
 **Description**:  
-Build a function that masks the username of a given email.
+Write a function that masks the username of a given email.
 
 ### Loan Qualification Checker
 **Description**:  
-Build a function that determines your eligibility for a loan, depending on your annual income and credit score.
+Write a function that determines your eligibility for a loan, depending on your annual income and credit score.
 
 ### Temperature Converter
 **Description**:  
