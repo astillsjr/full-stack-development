@@ -36,6 +36,9 @@ Write a function that determines if the given year is a leap year.
 **Description**:  
 Write a function that truncates a string to a certain length.
 
+### Confirm the Ending Tool
+**Description**:  
+Write a function that checks if a string ends with the given target string. Does NOT utilize the `.endsWith()` method.
 
 ---
 
