@@ -34,6 +34,7 @@ A structured collection of small projects created while learning JavaScript and 
 ### Arrays
 - [Shopping List](arrays/shopping-list/)
 - [Lunch Picker Program](arrays/lunch-picker/)
+- [Golf Score Translator](arrays/golf-score-translator/)
 
 ### Objects
 

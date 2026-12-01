@@ -12,6 +12,10 @@ Build a shopping list. Practice adding and removing elements from both the start
 **Description**:  
 Build a program that helps in managing lunch options. Practice adding and removing items, and randomly selecting a item from an array.
 
+### Golf Score Translator
+**Description**:  
+Write a function that converts the par and strokes in golf to their nickname.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
