@@ -32,6 +32,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Confirm Ending Tool](functions/confirm-ending-tool/)
 
 ### Arrays
+- [Shopping List](arrays/shopping-list/)
 
 ### Objects
 
