@@ -33,6 +33,7 @@ A structured collection of small projects created while learning JavaScript and 
 
 ### Arrays
 - [Shopping List](arrays/shopping-list/)
+- [Lunch Picker Program](arrays/lunch-picker/)
 
 ### Objects
 
