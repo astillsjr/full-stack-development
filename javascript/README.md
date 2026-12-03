@@ -37,6 +37,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Golf Score Translator](arrays/golf-score-translator/)
 
 ### Objects
+- [Wildlife Tracker](objects/wildlife-tracker/)
 
 ### Loops
 
