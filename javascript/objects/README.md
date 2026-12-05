@@ -12,6 +12,10 @@ Build a wildlife tracking program. Practice writing functions that add, remove, 
 **Description**:  
 Build a program that normalizes and validates cargo manifests. 
 
+### Recipe Tracker
+**Description**:  
+Build a recipe tracker using JavaScript objects.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
