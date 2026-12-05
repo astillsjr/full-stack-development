@@ -38,6 +38,7 @@ A structured collection of small projects created while learning JavaScript and 
 
 ### Objects
 - [Wildlife Tracker](objects/wildlife-tracker/)
+- [Cargo Manifest Validator](objects/cargo-manifest-validator/)
 
 ### Loops
 

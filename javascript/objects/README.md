@@ -8,6 +8,10 @@ This folder contains projects focused on JavaScript objects. These exercises rei
 **Description**:  
 Build a wildlife tracking program. Practice writing functions that add, remove, and update properties of an object.
 
+### Cargo Manifest Validator
+**Description**:  
+Build a program that normalizes and validates cargo manifests. 
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
