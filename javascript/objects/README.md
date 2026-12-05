@@ -16,6 +16,10 @@ Build a program that normalizes and validates cargo manifests.
 **Description**:  
 Build a recipe tracker using JavaScript objects.
 
+### Quiz Game
+**Description**:  
+Build a simple quiz game with questions from different academic subjects.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

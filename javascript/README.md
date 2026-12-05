@@ -40,6 +40,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Wildlife Tracker](objects/wildlife-tracker/)
 - [Cargo Manifest Validator](objects/cargo-manifest-validator/)
 - [Recipe Tracker](objects/recipe-tracker/)
+- [Quiz Game](objects/quiz-game/)
 
 ### Loops
 
