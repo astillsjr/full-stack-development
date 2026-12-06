@@ -20,6 +20,10 @@ Build a recipe tracker using JavaScript objects.
 **Description**:  
 Build a simple quiz game with questions from different academic subjects.
 
+### Record Collection
+**Description**:  
+Write a function that aids in the maintenance of a musical album collection.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

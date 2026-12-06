@@ -41,6 +41,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Cargo Manifest Validator](objects/cargo-manifest-validator/)
 - [Recipe Tracker](objects/recipe-tracker/)
 - [Quiz Game](objects/quiz-game/)
+- [Record Collection](objects/record-collection/)
 
 ### Loops
 
