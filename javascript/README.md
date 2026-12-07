@@ -50,7 +50,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [String Repeating Function](loops/string-repeating-function/)
 - [Sentence Analyzer](loops/sentence-analyzer/)
 - [Longest Word Finder App](loops/longest-word-finder/)
-
+- [Mutations Algorithm](loops/mutations-algorithm/)
 
 ### JavaScript Fundamentals Review
 

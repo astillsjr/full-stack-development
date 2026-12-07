@@ -24,6 +24,10 @@ Build a program that will take a sentence and get the count for the number of wo
 **Description**:  
 Write a function that returns the length of the longest word in the provided sentence.
 
+### Mutations Algorithm
+**Description**:  
+Write a function that checks if a given string is a "mutation" of another string (all the characters of the "mutated" string are present in the original string).
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
