@@ -42,6 +42,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Recipe Tracker](objects/recipe-tracker/)
 - [Quiz Game](objects/quiz-game/)
 - [Record Collection](objects/record-collection/)
+- [Artifact Provenance Auditor](objects/artifact-provenance-auditor/)
 
 ### Loops
 

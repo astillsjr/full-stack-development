@@ -24,6 +24,10 @@ Build a simple quiz game with questions from different academic subjects.
 **Description**:  
 Write a function that aids in the maintenance of a musical album collection.
 
+### Artifact Provenance Auditor
+**Description**:  
+Build a program that documents museum artifacts, with supplemental functions to look them up, tag them, move them between galleries, and summarize their history.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
