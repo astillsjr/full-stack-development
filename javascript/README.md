@@ -47,6 +47,7 @@ A structured collection of small projects created while learning JavaScript and 
 ### Loops
 - [Word Counter](loops/word-counter/)
 - [Factorial Calculator](loops/factorial-calculator/)
+- [String Repeating Function](loops/string-repeating-function/)
 
 ### JavaScript Fundamentals Review
 

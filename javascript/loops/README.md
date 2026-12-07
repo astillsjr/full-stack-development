@@ -12,6 +12,10 @@ Write a function that counts how often a string appears in an array of strings.
 **Description**:  
 Write a function that takes a number from the user and calculates the factorial of that number.
 
+### String Repeating Function
+**Description**:  
+Write a function that repeats a given string a specific number of times, without using the `.repeat()` method.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
