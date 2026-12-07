@@ -45,7 +45,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Artifact Provenance Auditor](objects/artifact-provenance-auditor/)
 
 ### Loops
-- [Word Counter](objects/word-counter/)
+- [Word Counter](loops/word-counter/)
 
 ### JavaScript Fundamentals Review
 
