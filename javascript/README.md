@@ -49,6 +49,8 @@ A structured collection of small projects created while learning JavaScript and 
 - [Factorial Calculator](loops/factorial-calculator/)
 - [String Repeating Function](loops/string-repeating-function/)
 - [Sentence Analyzer](loops/sentence-analyzer/)
+- [Longest Word Finder App](loops/longest-word-finder/)
+
 
 ### JavaScript Fundamentals Review
 

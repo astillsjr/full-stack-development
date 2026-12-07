@@ -20,6 +20,10 @@ Write a function that repeats a given string a specific number of times, without
 **Description**:  
 Build a program that will take a sentence and get the count for the number of words, vowels, consonants, and punctuation marks.
 
+### Longest Word Finder App
+**Description**:  
+Write a function that returns the length of the longest word in the provided sentence.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
