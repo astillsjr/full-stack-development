@@ -16,6 +16,10 @@ Write a function that takes a number from the user and calculates the factorial 
 **Description**:  
 Write a function that repeats a given string a specific number of times, without using the `.repeat()` method.
 
+### Sentence Analyzer
+**Description**:  
+Build a program that will take a sentence and get the count for the number of words, vowels, consonants, and punctuation marks.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
