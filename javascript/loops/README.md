@@ -8,6 +8,10 @@ This folder contains projects focused on JavaScript loops. These exercises reinf
 **Description**:  
 Write a function that counts how often a string appears in an array of strings.
 
+### Factorial Calculator
+**Description**:  
+Write a function that takes a number from the user and calculates the factorial of that number.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
