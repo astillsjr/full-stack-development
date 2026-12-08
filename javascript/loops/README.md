@@ -28,6 +28,10 @@ Write a function that returns the length of the longest word in the provided sen
 **Description**:  
 Write a function that checks if a given string is a "mutation" of another string (all the characters of the "mutated" string are present in the original string).
 
+### Missing Letter Detector
+**Description**:  
+Write a function that scans through a range of alphabetical letters to find a missing letter if it occurs.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
