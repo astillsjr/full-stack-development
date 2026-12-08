@@ -52,6 +52,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Longest Word Finder App](loops/longest-word-finder/)
 - [Mutations Algorithm](loops/mutations-algorithm/)
 - [Missing Letter Dectector](loops/missing-letter-detector/)
+- [Profile Lookup](loops/profile-lookup/)
 
 ### JavaScript Fundamentals Review
 

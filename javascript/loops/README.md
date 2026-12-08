@@ -32,6 +32,10 @@ Write a function that checks if a given string is a "mutation" of another string
 **Description**:  
 Write a function that scans through a range of alphabetical letters to find a missing letter if it occurs.
 
+### Profile Lookup
+**Description**:  
+Build a profile lookup that loops up information about people in a contacts list.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
