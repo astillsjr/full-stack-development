@@ -53,6 +53,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Mutations Algorithm](loops/mutations-algorithm/)
 - [Missing Letter Dectector](loops/missing-letter-detector/)
 - [Profile Lookup](loops/profile-lookup/)
+- [Data Sanitizer Sweep Process](loops/data-sanitizer-sweep/)
 
 ### JavaScript Fundamentals Review
 

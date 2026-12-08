@@ -36,6 +36,10 @@ Write a function that scans through a range of alphabetical letters to find a mi
 **Description**:  
 Build a profile lookup that loops up information about people in a contacts list.
 
+### Data Sanitizer Sweep Process
+**Description**:  
+Build a program that cleans semi-structured log files by replacing disallowed characters and tracking how many entries were processed.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
