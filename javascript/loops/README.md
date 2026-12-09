@@ -44,6 +44,10 @@ Build a program that cleans semi-structured log files by replacing disallowed ch
 **Description**:  
 Build a roster of astronauts for space mission.
 
+### Chunky Monkey Algorithm
+**Description**:  
+Write a function that divides an array into smaller arrays of a given size.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
