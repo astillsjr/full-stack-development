@@ -56,6 +56,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Data Sanitizer Sweep Process](loops/data-sanitizer-sweep/)
 - [Space Mission Roster](loops/space-mission-roster/)
 - [Chunky Monkey Algorithm](loops/chunky-monkey-algorithm/)
+- [Device Loan Ledger](loops/device-loan-ledger/)
 
 ### JavaScript Fundamentals Review
 

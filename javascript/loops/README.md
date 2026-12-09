@@ -48,6 +48,10 @@ Build a roster of astronauts for space mission.
 **Description**:  
 Write a function that divides an array into smaller arrays of a given size.
 
+### Device Loan Ledger
+**Description**:  
+Build a ledger application that manages IT hardware devices.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
