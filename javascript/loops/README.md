@@ -52,6 +52,10 @@ Write a function that divides an array into smaller arrays of a given size.
 **Description**:  
 Build a ledger application that manages IT hardware devices.
 
+### Heritage Library Catalog
+**Description**:  
+Build a catalog application that parses raw book data, searches and groups entries, validates data quality, and exports results to different formats.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
