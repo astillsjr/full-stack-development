@@ -57,7 +57,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Space Mission Roster](loops/space-mission-roster/)
 - [Chunky Monkey Algorithm](loops/chunky-monkey-algorithm/)
 - [Device Loan Ledger](loops/device-loan-ledger/)
-- [Heritage Library Catalog](loops/device-loan-ledger/)
+- [Heritage Library Catalog](loops/heritage-library-catalog/)
 - [Smart Pantry Restocker](loops/smart-pantry-restocker/)
 
 ### JavaScript Fundamentals Review
