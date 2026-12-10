@@ -56,6 +56,10 @@ Build a ledger application that manages IT hardware devices.
 **Description**:  
 Build a catalog application that parses raw book data, searches and groups entries, validates data quality, and exports results to different formats.
 
+### Smart Pantry Restocker
+**Description**:  
+Build a small pantry management program to simulate recieving a shipment of pantry items, deciding what to do with each item, and organizing the results for storage.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

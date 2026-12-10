@@ -58,6 +58,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Chunky Monkey Algorithm](loops/chunky-monkey-algorithm/)
 - [Device Loan Ledger](loops/device-loan-ledger/)
 - [Heritage Library Catalog](loops/device-loan-ledger/)
+- [Smart Pantry Restocker](loops/smart-pantry-restocker/)
 
 ### JavaScript Fundamentals Review
 
