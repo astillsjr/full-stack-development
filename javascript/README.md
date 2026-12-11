@@ -59,6 +59,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Device Loan Ledger](loops/device-loan-ledger/)
 - [Heritage Library Catalog](loops/heritage-library-catalog/)
 - [Smart Pantry Restocker](loops/smart-pantry-restocker/)
+- [Festival Crowd Flow Simulator](loops/festival-crowd-flow/)
 
 ### JavaScript Fundamentals Review
 

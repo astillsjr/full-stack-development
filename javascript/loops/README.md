@@ -60,6 +60,10 @@ Build a catalog application that parses raw book data, searches and groups entri
 **Description**:  
 Build a small pantry management program to simulate recieving a shipment of pantry items, deciding what to do with each item, and organizing the results for storage.
 
+### Festival Crowd Flow Simulator
+**Description**:  
+Build a program that simulates the flow of attendees at a music festival.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
