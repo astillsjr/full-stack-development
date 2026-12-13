@@ -62,6 +62,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Festival Crowd Flow Simulator](loops/festival-crowd-flow/)
 - [Traffic Light Sequencer](loops/traffic-light-sequencer/)
 - [Campus Directory Normalizer](loops/campus-directory-normalizer/)
+- [Proofreading Tool](loops/proofreading-tool/)
 
 ### JavaScript Fundamentals Review
 

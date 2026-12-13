@@ -72,6 +72,10 @@ Build a program that simulates configurable traffic light cycles and log anomali
 **Description**:  
 Build a program that creates lookup tables from nested data, then uses the tables to perform fast and efficient searches.
 
+### Proofreading Tool
+**Description**:  
+Build a program that analyzes arrays of words for palindromes and repeated phrases.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
