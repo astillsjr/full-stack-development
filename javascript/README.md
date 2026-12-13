@@ -61,6 +61,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Smart Pantry Restocker](loops/smart-pantry-restocker/)
 - [Festival Crowd Flow Simulator](loops/festival-crowd-flow/)
 - [Traffic Light Sequencer](loops/traffic-light-sequencer/)
+- [Campus Directory Normalizer](loops/campus-directory-normalizer/)
 
 ### JavaScript Fundamentals Review
 

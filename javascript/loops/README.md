@@ -68,6 +68,10 @@ Build a program that simulates the flow of attendees at a music festival.
 **Description**:  
 Build a program that simulates configurable traffic light cycles and log anomalies.
 
+### Campus Directory Normalizer
+**Description**:  
+Build a program that creates lookup tables from nested data, then uses the tables to perform fast and efficient searches.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
