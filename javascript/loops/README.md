@@ -64,6 +64,10 @@ Build a small pantry management program to simulate recieving a shipment of pant
 **Description**:  
 Build a program that simulates the flow of attendees at a music festival.
 
+### Traffic Light Sequencer
+**Description**:  
+Build a program that simulates configurable traffic light cycles and log anomalies.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
