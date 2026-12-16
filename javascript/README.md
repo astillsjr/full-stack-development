@@ -73,6 +73,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Gradebook App](fundamentals-review/gradebook-app/)
 - [Coherent Narrative Restoration](fundamentals-review/coherent-narrative-restoration/)
 - [Title Case Converter](fundamentals-review/title-case-converter/)
+- [Falsy Remover](fundamentals-review/falsy-remover/)
 
 ### Higher-Order Functions and Callbacks
 

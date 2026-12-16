@@ -36,6 +36,10 @@ Build a program that restores a coherent narrative from a corrupted array of sto
 **Description**:  
 Write a function that converts a string to title case.
 
+### Falsy Remover
+**Description**:  
+Write a function that removes all falsy values from an array.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
