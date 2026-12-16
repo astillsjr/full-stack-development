@@ -28,6 +28,10 @@ Write a function that geneartes a pyramid of a given pattern character.
 **Description**:  
 Build a program that averages a class's test scores, gets the letter grade for a specific test score, and provides a summary of a student's performance in the class.
 
+### Coherent Narrative Restoration from an Array of Story Fragments
+**Description**:  
+Build a program that restores a coherent narrative from a corrupted array of story fragments.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

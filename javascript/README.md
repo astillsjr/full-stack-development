@@ -71,6 +71,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Slice and Splice Algorithm](fundamentals-review/slice-and-splice-algorithm/)
 - [Pyramid Generator](fundamentals-review/pyramid-generator/)
 - [Gradebook App](fundamentals-review/gradebook-app/)
+- [Coherent Narrative Restoration](fundamentals-review/coherent-narrative-restoration/)
 
 ### Higher-Order Functions and Callbacks
 
