@@ -68,6 +68,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [String Inverter](fundamentals-review/string-inverter/)
 - [Largest Number Finder](fundamentals-review/largest-number-finder/)
 - [First Element Finder](fundamentals-review/first-element-finder/)
+- [Slice and Splice Algorithm](fundamentals-review/slice-and-splice-algorithm/)
 
 ### Higher-Order Functions and Callbacks
 

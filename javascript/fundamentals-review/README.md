@@ -16,6 +16,10 @@ Write a function that returns an array of the largest number from each provided 
 **Description**:  
 Write a function that looks through an array and returns the first element that passed a test function.
 
+### Slice and Splice Algorithm
+**Description**:  
+Create an algorithm that merges two arrays.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
