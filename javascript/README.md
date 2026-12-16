@@ -66,6 +66,7 @@ A structured collection of small projects created while learning JavaScript and 
 
 ### JavaScript Fundamentals Review
 - [String Inverter](fundamentals-review/string-inverter/)
+- [Largest Number Finder](fundamentals-review/largest-number-finder/)
 
 ### Higher-Order Functions and Callbacks
 

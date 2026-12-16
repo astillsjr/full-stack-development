@@ -8,6 +8,10 @@ This folder contains projects focused on JavaScript fundamentals. These exercise
 **Description**:  
 Write a function that reverses the characters of a given string.
 
+### Largest Number Finder
+**Description**:  
+Write a function that returns an array of the largest number from each provided sub-array.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
