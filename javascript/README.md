@@ -70,6 +70,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [First Element Finder](fundamentals-review/first-element-finder/)
 - [Slice and Splice Algorithm](fundamentals-review/slice-and-splice-algorithm/)
 - [Pyramid Generator](fundamentals-review/pyramid-generator/)
+- [Gradebook App](fundamentals-review/gradebook-app/)
 
 ### Higher-Order Functions and Callbacks
 

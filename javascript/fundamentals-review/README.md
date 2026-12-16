@@ -24,6 +24,10 @@ Create an algorithm that merges two arrays.
 **Description**:  
 Write a function that geneartes a pyramid of a given pattern character.
 
+### Gradebook App
+**Description**:  
+Build a program that averages a class's test scores, gets the letter grade for a specific test score, and provides a summary of a student's performance in the class.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
