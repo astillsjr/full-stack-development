@@ -20,6 +20,10 @@ Write a function that looks through an array and returns the first element that 
 **Description**:  
 Create an algorithm that merges two arrays.
 
+### Pyramid Generator
+**Description**:  
+Write a function that geneartes a pyramid of a given pattern character.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
