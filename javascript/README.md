@@ -65,6 +65,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Proofreading Tool](loops/proofreading-tool/)
 
 ### JavaScript Fundamentals Review
+- [String Inverter](fundamentals-review/string-inverter/)
 
 ### Higher-Order Functions and Callbacks
 
