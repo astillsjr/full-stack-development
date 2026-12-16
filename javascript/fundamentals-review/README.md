@@ -32,6 +32,10 @@ Build a program that averages a class's test scores, gets the letter grade for a
 **Description**:  
 Build a program that restores a coherent narrative from a corrupted array of story fragments.
 
+### Title Case Converter
+**Description**:  
+Write a function that converts a string to title case.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

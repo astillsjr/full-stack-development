@@ -72,6 +72,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Pyramid Generator](fundamentals-review/pyramid-generator/)
 - [Gradebook App](fundamentals-review/gradebook-app/)
 - [Coherent Narrative Restoration](fundamentals-review/coherent-narrative-restoration/)
+- [Title Case Converter](fundamentals-review/title-case-converter/)
 
 ### Higher-Order Functions and Callbacks
 
