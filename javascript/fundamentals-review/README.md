@@ -12,6 +12,10 @@ Write a function that reverses the characters of a given string.
 **Description**:  
 Write a function that returns an array of the largest number from each provided sub-array.
 
+### First Element Finder
+**Description**:  
+Write a function that looks through an array and returns the first element that passed a test function.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
