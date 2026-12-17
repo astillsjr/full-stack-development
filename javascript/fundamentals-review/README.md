@@ -56,6 +56,10 @@ Write a function that generates a random password of a given length.
 **Description**:  
 Write a function that outputs the sum of all the numbers between two bounds (inclusive). 
 
+### DNA Pair Generator
+**Description**:  
+Write a function that matches the missing base pairs for a provided DNA strand.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

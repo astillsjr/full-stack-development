@@ -78,6 +78,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Unique Sorted Union](fundamentals-review/unique-sorted-union/)
 - [Password Generator](fundamentals-review/password-generator/)
 - [Sum All Numbers Algorithm](fundamentals-review/sum-all-numbers-algoritm/)
+- [DNA Pair Generator](fundamentals-review/dna-pair-generator/)
 
 ### Higher-Order Functions and Callbacks
 
