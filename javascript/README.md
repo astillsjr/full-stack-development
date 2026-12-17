@@ -79,6 +79,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Password Generator](fundamentals-review/password-generator/)
 - [Sum All Numbers Algorithm](fundamentals-review/sum-all-numbers-algoritm/)
 - [DNA Pair Generator](fundamentals-review/dna-pair-generator/)
+- [HTML Entity Converter](fundamentals-review/html-entity-converter/)
 
 ### Higher-Order Functions and Callbacks
 

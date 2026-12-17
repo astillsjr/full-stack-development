@@ -60,6 +60,10 @@ Write a function that outputs the sum of all the numbers between two bounds (inc
 **Description**:  
 Write a function that matches the missing base pairs for a provided DNA strand.
 
+### HTML Entity Converter
+**Description**:  
+Write a function that converts special characters in a string with their corresponding HTML entities.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
