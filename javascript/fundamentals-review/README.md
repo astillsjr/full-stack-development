@@ -52,6 +52,10 @@ Write a function that merges all the unique elements of multiple arrays into one
 **Description**:  
 Write a function that generates a random password of a given length.
 
+### Sum All Numbers Algorithm
+**Description**:  
+Write a function that outputs the sum of all the numbers between two bounds (inclusive). 
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

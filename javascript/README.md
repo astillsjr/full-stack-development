@@ -77,6 +77,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Inventory Management Program](fundamentals-review/inventory-management-program/)
 - [Unique Sorted Union](fundamentals-review/unique-sorted-union/)
 - [Password Generator](fundamentals-review/password-generator/)
+- [Sum All Numbers Algorithm](fundamentals-review/sum-all-numbers-algoritm/)
 
 ### Higher-Order Functions and Callbacks
 
