@@ -75,6 +75,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Title Case Converter](fundamentals-review/title-case-converter/)
 - [Falsy Remover](fundamentals-review/falsy-remover/)
 - [Inventory Management Program](fundamentals-review/inventory-management-program/)
+- [Unique Sorted Union](fundamentals-review/unique-sorted-union/)
 
 ### Higher-Order Functions and Callbacks
 

@@ -44,6 +44,10 @@ Write a function that removes all falsy values from an array.
 **Description**:  
 Build an inventory management program that allows additions, updates, searches, and the removal of products from an inventory.
 
+### Unique Sorted Union
+**Description**:  
+Write a function that merges all the unique elements of multiple arrays into one array.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
