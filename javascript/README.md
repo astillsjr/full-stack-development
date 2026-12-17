@@ -76,6 +76,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Falsy Remover](fundamentals-review/falsy-remover/)
 - [Inventory Management Program](fundamentals-review/inventory-management-program/)
 - [Unique Sorted Union](fundamentals-review/unique-sorted-union/)
+- [Password Generator](fundamentals-review/password-generator/)
 
 ### Higher-Order Functions and Callbacks
 

@@ -48,6 +48,10 @@ Build an inventory management program that allows additions, updates, searches, 
 **Description**:  
 Write a function that merges all the unique elements of multiple arrays into one array.
 
+### Password Generator
+**Description**:  
+Write a function that generates a random password of a given length.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
