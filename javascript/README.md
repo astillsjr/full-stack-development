@@ -74,6 +74,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Coherent Narrative Restoration](fundamentals-review/coherent-narrative-restoration/)
 - [Title Case Converter](fundamentals-review/title-case-converter/)
 - [Falsy Remover](fundamentals-review/falsy-remover/)
+- [Inventory Management Program](fundamentals-review/inventory-management-program/)
 
 ### Higher-Order Functions and Callbacks
 

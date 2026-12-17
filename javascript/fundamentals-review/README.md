@@ -40,6 +40,10 @@ Write a function that converts a string to title case.
 **Description**:  
 Write a function that removes all falsy values from an array.
 
+### Inventory Management Program
+**Description**:  
+Build an inventory management program that allows additions, updates, searches, and the removal of products from an inventory.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
