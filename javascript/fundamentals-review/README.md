@@ -72,6 +72,10 @@ Write a function that computes the sum of all odd Finbonacci numbers that are le
 **Description**:  
 Write a function that skips elements in an array until it finds an acceptable one based on a specific test function.
 
+### Playlist Remix Engine
+**Description**:  
+Build a program that creates a single remix playlist from multiple playlists submitted by listeners.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

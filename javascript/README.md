@@ -82,6 +82,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [HTML Entity Converter](fundamentals-review/html-entity-converter/)
 - [Odd Fibonacci Sum Calculator](fundamentals-review/odd-fibonacci-sum/)
 - [Element Skipper](fundamentals-review/element-skipper/)
+- [Playlist Remix Engine](fundamentals-review/playlist-remix-engine/)
 
 ### Higher-Order Functions and Callbacks
 
