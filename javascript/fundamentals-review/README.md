@@ -64,6 +64,10 @@ Write a function that matches the missing base pairs for a provided DNA strand.
 **Description**:  
 Write a function that converts special characters in a string with their corresponding HTML entities.
 
+### Odd Fibonacci Sum Calculator
+**Description**:  
+Write a function that computes the sum of all odd Finbonacci numbers that are less than or equal to a given positive integer. 
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

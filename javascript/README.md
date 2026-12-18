@@ -80,6 +80,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Sum All Numbers Algorithm](fundamentals-review/sum-all-numbers-algoritm/)
 - [DNA Pair Generator](fundamentals-review/dna-pair-generator/)
 - [HTML Entity Converter](fundamentals-review/html-entity-converter/)
+- [Odd Fibonacci Sum Calculator](fundamentals-review/odd-fibonacci-sum/)
 
 ### Higher-Order Functions and Callbacks
 
