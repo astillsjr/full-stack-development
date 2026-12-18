@@ -68,6 +68,10 @@ Write a function that converts special characters in a string with their corresp
 **Description**:  
 Write a function that computes the sum of all odd Finbonacci numbers that are less than or equal to a given positive integer. 
 
+### Element Skipper
+**Description**:  
+Write a function that skips elements in an array until it finds an acceptable one based on a specific test function.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

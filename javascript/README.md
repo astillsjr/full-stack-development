@@ -81,6 +81,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [DNA Pair Generator](fundamentals-review/dna-pair-generator/)
 - [HTML Entity Converter](fundamentals-review/html-entity-converter/)
 - [Odd Fibonacci Sum Calculator](fundamentals-review/odd-fibonacci-sum/)
+- [Element Skipper](fundamentals-review/element-skipper/)
 
 ### Higher-Order Functions and Callbacks
 
