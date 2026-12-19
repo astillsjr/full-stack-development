@@ -85,6 +85,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Playlist Remix Engine](fundamentals-review/playlist-remix-engine/)
 
 ### Higher-Order Functions and Callbacks
+- [Library Manager](higher-order-functions-and-callbacks/library-manager/)
 
 ### DOM Manipulation and Events
 
