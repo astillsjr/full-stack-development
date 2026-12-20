@@ -87,6 +87,7 @@ A structured collection of small projects created while learning JavaScript and 
 ### Higher-Order Functions and Callbacks
 - [Library Manager](higher-order-functions-and-callbacks/library-manager/)
 - [Book Organizer](higher-order-functions-and-callbacks/book-organizer/)
+- [Sorted Index Finder](higher-order-functions-and-callbacks/sorted-index-finder/)
 
 ### DOM Manipulation and Events
 

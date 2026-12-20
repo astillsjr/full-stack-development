@@ -11,6 +11,10 @@ Build a library manager app to practice working with different higher order func
 **Description**:  
 Build a program that filters books by their release year then sorts the filtered list in ascending order.
 
+### Sorted Index Finder
+**Description**:  
+Write a function that returns the lowest index at which a value should be inserted into an array once it has been sorted in ascending order.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
