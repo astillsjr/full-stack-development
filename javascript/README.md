@@ -88,7 +88,8 @@ A structured collection of small projects created while learning JavaScript and 
 - [Library Manager](higher-order-functions-and-callbacks/library-manager/)
 - [Book Organizer](higher-order-functions-and-callbacks/book-organizer/)
 - [Sorted Index Finder](higher-order-functions-and-callbacks/sorted-index-finder/)
-- [Symmetric Difference Function](higher-order-functions-and-callbacks/symmetric-difference-function/)
+- [Symmetric Difference Function](higher-order-functions-and-callbacks/symmetric-difference/)
+- [Value Remover Function](higher-order-functions-and-callbacks/value-remover/)
 
 ### DOM Manipulation and Events
 

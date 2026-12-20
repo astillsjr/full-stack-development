@@ -19,6 +19,10 @@ Write a function that returns the lowest index at which a value should be insert
 **Description**:  
 Write a function that returns the symmetric differnce of two arrays.
 
+### Value Remover Function
+**Description**:  
+Write a function that removes specified values from an array.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
