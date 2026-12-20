@@ -15,6 +15,10 @@ Build a program that filters books by their release year then sorts the filtered
 **Description**:  
 Write a function that returns the lowest index at which a value should be inserted into an array once it has been sorted in ascending order.
 
+### Symmetric Difference Function
+**Description**:  
+Write a function that returns the symmetric differnce of two arrays.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
