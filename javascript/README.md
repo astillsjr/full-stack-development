@@ -93,6 +93,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Matching Object Filter](higher-order-functions-and-callbacks/matching-object-filter/)
 - [Range-Based LCM Calculator](higher-order-functions-and-callbacks/range-based-lcm-calculator/)
 - [Deep Flattening Tool](higher-order-functions-and-callbacks/deep-flattening-tool/)
+- [All-True Property Validator](higher-order-functions-and-callbacks/all-true-property-validator/)
 
 ### DOM Manipulation and Events
 

@@ -35,6 +35,10 @@ Write a function that takes an array of two numbers and returns the least common
 **Description**:  
 Implement an array flattening algorithm.
 
+### All-True Proptery Validator
+**Description**:  
+Write a function that tests a specific property of each object in an array to see if it always has a truthy value or not.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
