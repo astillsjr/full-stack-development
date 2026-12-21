@@ -92,6 +92,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Value Remover Function](higher-order-functions-and-callbacks/value-remover/)
 - [Matching Object Filter](higher-order-functions-and-callbacks/matching-object-filter/)
 - [Range-Based LCM Calculator](higher-order-functions-and-callbacks/range-based-lcm-calculator/)
+- [Deep Flattening Tool](higher-order-functions-and-callbacks/deep-flattening-tool/)
 
 ### DOM Manipulation and Events
 

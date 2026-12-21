@@ -31,6 +31,10 @@ Write a function that filters an array of objects and returns only those objects
 **Description**:  
 Write a function that takes an array of two numbers and returns the least common multiple (LCM) of those two numbers and all the numbers between them.
 
+### Deep Flattening Tool
+**Description**:  
+Implement an array flattening algorithm.
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.
