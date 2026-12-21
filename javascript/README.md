@@ -91,6 +91,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Symmetric Difference Function](higher-order-functions-and-callbacks/symmetric-difference/)
 - [Value Remover Function](higher-order-functions-and-callbacks/value-remover/)
 - [Matching Object Filter](higher-order-functions-and-callbacks/matching-object-filter/)
+- [Range-Based LCM Calculator](higher-order-functions-and-callbacks/range-based-lcm-calculator/)
 
 ### DOM Manipulation and Events
 

@@ -25,8 +25,11 @@ Write a function that removes specified values from an array.
 
 ### Matching Object Filter
 **Description**:  
-Write a function that that filters an array of objects and returns only those objects that match all key-value pairs in a given source object.
+Write a function that filters an array of objects and returns only those objects that match all key-value pairs in a given source object.
 
+### Range-Based LCM Calculator
+**Description**:  
+Write a function that takes an array of two numbers and returns the least common multiple (LCM) of those two numbers and all the numbers between them.
 
 ---
 
