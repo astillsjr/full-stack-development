@@ -23,6 +23,11 @@ Write a function that returns the symmetric differnce of two arrays.
 **Description**:  
 Write a function that removes specified values from an array.
 
+### Matching Object Filter
+**Description**:  
+Write a function that that filters an array of objects and returns only those objects that match all key-value pairs in a given source object.
+
+
 ---
 
 Each project is self-contained within its own folder and includes a `script.js` file.

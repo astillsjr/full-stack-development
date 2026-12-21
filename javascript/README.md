@@ -90,6 +90,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Sorted Index Finder](higher-order-functions-and-callbacks/sorted-index-finder/)
 - [Symmetric Difference Function](higher-order-functions-and-callbacks/symmetric-difference/)
 - [Value Remover Function](higher-order-functions-and-callbacks/value-remover/)
+- [Matching Object Filter](higher-order-functions-and-callbacks/matching-object-filter/)
 
 ### DOM Manipulation and Events
 
