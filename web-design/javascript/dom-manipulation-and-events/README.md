@@ -6,7 +6,11 @@ This folder contains projects focused on manipulating DOM elements and handling 
 
 ### Storytelling App
 **Description**:  
-Build a storytelling app that allows users to select a type of story and display a short story of that type. 
+Build a storytelling app that allows users to select a type of story and display a short story of that type.
+
+### Emoji Reactor
+**Description**:  
+Build an emoji reactor app that allows users to convey how they are feeling using a selection of emojis.
 
 ---
 
