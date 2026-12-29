@@ -4,11 +4,11 @@ A structured collection of small projects created while learning CSS and web dev
 
 ## Project Categories
 
-### Certification Projects
-- [Playing Cards](certification-projects/playing-cards/)
-- [Book Inventory App](certification-projects/book-inventory-app/)
-- [Technical Documentation Page](certification-projects/technical-documentation/)
-- [Product Landing Page](certification-projects/product-landing-page/)
+### Exam Prep Projects
+- [Playing Cards](exam-prep-projects/playing-cards/)
+- [Book Inventory App](exam-prep-projects/book-inventory-app/)
+- [Technical Documentation Page](exam-prep-projects/technical-documentation/)
+- [Product Landing Page](exam-prep-projects/product-landing-page/)
 
 ### Basic CSS
 - [Cafe Menu](basic-css/cafe-menu/)

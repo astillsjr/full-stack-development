@@ -4,8 +4,8 @@ A structured collection of small projects created while learning HTML and web de
 
 ## Project Categories
 
-### Certification Projects
-- [Survey Form](certification-projects/survey-form/)
+### Exam Prep Projects
+- [Survey Form](exam-prep-projects/survey-form/)
 
 ### Basic HTML
 - [Curriculum Outline](basic-html/curriculum-outline/)

@@ -4,7 +4,7 @@ A structured collection of small projects created while learning JavaScript and 
 
 ## Project Categories
 
-### Certification Projects
+### Exam Prep Projects
 
 ### Variables and Strings
 - [Greeting Bot](variables-and-strings/greeting-bot/)
