@@ -1,6 +1,7 @@
 # Higher Order Functions and Callbacks Projects
 
 This folder contains projects focused on higher order functions and callbacks.
+
 ## Projects
 
 ### Library Manager
