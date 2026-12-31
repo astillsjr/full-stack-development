@@ -16,6 +16,10 @@ Build an emoji reactor app that allows users to convey how they are feeling usin
 **Description**:  
 Build an art supplies list with the ability to favorite the listed supplies.
 
+### Music Instrument Filter
+**Description**:  
+Add functionality to a static page so that instruments could be filtered depending on their family.
+
 ---
 
 Each project is self-contained within its own folder and includes a `index.html`, `styles.css`, and `script.js` file.

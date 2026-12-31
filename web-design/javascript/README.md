@@ -99,6 +99,7 @@ A structured collection of small projects created while learning JavaScript and 
 - [Storytelling App](dom-manipulation-and-events/storytelling-app/)
 - [Emoji Reactor](dom-manipulation-and-events/emoji-reactor/)
 - [Favorite Icon Toggle](dom-manipulation-and-events/favorite-icon-toggler/)
+- [Music Instrument Filter](dom-manipulation-and-events/music-instrument-filter/)
 
 ### JavaScript and Accessibility
 
