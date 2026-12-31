@@ -12,6 +12,10 @@ Build a storytelling app that allows users to select a type of story and display
 **Description**:  
 Build an emoji reactor app that allows users to convey how they are feeling using a selection of emojis.
 
+### Favorite Icon Toggler
+**Description**:  
+Build an art supplies list with the ability to favorite the listed supplies.
+
 ---
 
 Each project is self-contained within its own folder and includes a `index.html`, `styles.css`, and `script.js` file.

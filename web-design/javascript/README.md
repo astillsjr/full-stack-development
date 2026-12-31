@@ -96,6 +96,8 @@ A structured collection of small projects created while learning JavaScript and 
 - [All-True Property Validator](higher-order-functions-and-callbacks/all-true-property-validator/)
 
 ### DOM Manipulation and Events
+- [Storytelling App](dom-manipulation-and-events/storytelling-app/)
+- [Emoji Reactor](dom-manipulation-and-events/emoji-reactor/)
 
 ### JavaScript and Accessibility
 
