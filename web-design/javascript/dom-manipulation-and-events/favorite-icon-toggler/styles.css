@@ -1,0 +1,42 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Trebuchet MS, serif;
+  font-weight: 600;
+  background-color: burlywood;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.item-list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 3px solid brown;
+  width: 200px;
+  font-size: 0.9rem;
+}
+
+.favorite-icon {
+  font-size: 1.35rem;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.filled {
+  color: #d22b2b;
+}
